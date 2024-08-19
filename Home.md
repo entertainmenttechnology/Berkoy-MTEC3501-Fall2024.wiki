@@ -1,0 +1,16 @@
+**Welcome to our Wiki for MTEC 3501 Culmination Project Development!**  
+  
+Here is where you can find our [syllabus](https://github.com/entertainmenttechnology/Berkoy-MTEC3501-Fall2024/wiki/Syllabus).   
+
+This is an [evolving list of resources](https://github.com/entertainmenttechnology/Berkoy-MTEC3501-Fall2024/wiki/Resources).         
+  
+Check out events to review for [extra credit](https://github.com/entertainmenttechnology/Berkoy-MTEC3501-Fall2024/wiki/Extra-Credit-Reviews).  
+  
+The browser version of [our Slack channel is here]() (though installing the app is recommended).     
+  
+For office hours with your prof, schedule via [Calendly](https://calendly.com/aberkoy).    
+  
+_Find details on Slack for accessing our Zoom meetings._     
+  
+## Assignments:    
+coming soon
