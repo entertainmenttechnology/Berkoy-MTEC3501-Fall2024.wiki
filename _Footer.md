@@ -2,4 +2,4 @@
 
 You are free to distribute, remix, adapt, and build upon the material for noncommercial purposes only. Credit must be given to the original creator. 
 
-Development of this course was supported by an Open Educational Resource (OER) Fellowship at New York City College of Technology, City University of New York. 
+Development of this course has been supported by an Open Educational Resource (OER) Fellowship at New York City College of Technology, City University of New York. 
