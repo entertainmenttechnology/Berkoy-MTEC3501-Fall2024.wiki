@@ -133,11 +133,11 @@ _The topics and schedule are subject to change as needed. Assignment details and
 **WEEK 3: M 9/23 (IN PERSON)**     
 * Implementing an iterative design process
 * Precedent research   
-* Show and Tell Presentations - Group A       
+* Show and Tell Presentations - Group A- Bruce, Jason, Hugo, Jay, Osak         
 
 **WEEK 4: M 9/30 (IN PERSON)**   
 * Feedback Forum - 3 Ideas    
-* Show and Tell Presentations - Group B    
+* Show and Tell Presentations - Group B - Sen, Nate, Reggie, Peter, Eddie     
  
 **WEEK 5: M 10/7 (ZOOM)**      
 * Idea Incubator - Proposal Draft Development  
