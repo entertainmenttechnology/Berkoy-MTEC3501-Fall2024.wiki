@@ -12,4 +12,4 @@ _Find details on Slack for accessing our Zoom meetings._
   
 ## Assignments:    
 [Session 1 (9.9)](https://github.com/entertainmenttechnology/Berkoy-MTEC3501-Fall2024/wiki/Session-1-(9.9))   
-[Session 2 (9.16)]()
+[Session 2 (9.16)](https://github.com/entertainmenttechnology/Berkoy-MTEC3501-Fall2024/wiki/Session-2-(9.16))
