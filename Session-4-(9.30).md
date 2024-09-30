@@ -20,6 +20,9 @@ _Note that we will meet on ZOOM for our next class on 10/7._
 * **Consider using the [pomodoro technique](https://www.youtube.com/watch?v=1l4w7uHdNaQ)** while you work on your draft.   
 * **Submit the completed proposal as a Google doc in our shared Google Drive folder** (check Discord for folder link and more info). Name the file "Session4_[yourName]_Proposal". (For example, "Session4_AllisonB_Proposal")   
   
-
+### **Reach out to potential collaborators and for faculty feedback as needed**
+* **If you are seeking core collaborators** for your project idea, reach out now (if you have not already done so). Get confirmation within the week of interest and commitment. If you are unable to find collaborators, reduce the scope of your project to complete on your own, or pivot to another idea.      
+* **If you are seeking contributions from others with a smaller scope** (for example, music contribution for a game, a small number of illustrations or assets, etc), reach out now and/or write up what you are looking for and we can send your pitches to MTEC, ENT, and COMD students more broadly.
+* **If you have technical questions and/or can use more guidance about any of your ideas**, now is the time to make appointments with faculty during their office hours.
 
 
