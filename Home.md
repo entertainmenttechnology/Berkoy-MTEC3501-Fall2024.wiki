@@ -8,7 +8,7 @@ Check out events to review for [extra credit](https://github.com/entertainmentte
   
 For office hours with your prof, schedule via [Calendly](https://calendly.com/aberkoy).    
   
-_Find details on Slack for accessing our Zoom meetings._     
+_Find details on Discord for accessing our Zoom meetings._     
   
 ## Assignments:    
 [Session 1 (9.9)](https://github.com/entertainmenttechnology/Berkoy-MTEC3501-Fall2024/wiki/Session-1-(9.9))   
