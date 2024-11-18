@@ -20,7 +20,9 @@ _Note that we will meet IN PERSON for our next class on 11/25. All sessions are 
 * **Submit documentation of your work in progress** into your newly created folder through photos, video, code, and/or other documents. 
  
 
+## Save the date: Thursday, 12/12 Culmination Presentations 
 
+On Thursday, 12/12 from 1-4 PM, the current cohort of ENT + MTEC Culmination students will present their Culmination projects. Please attend! _(To incentivize this further: anyone who attends for at least 30 minutes will receive extra credit.)_
  
 
 
