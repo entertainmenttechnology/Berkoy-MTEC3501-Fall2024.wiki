@@ -21,4 +21,5 @@ _Find details on Discord for accessing our Zoom meetings._
 [Session 8 (10.28)](https://github.com/entertainmenttechnology/Berkoy-MTEC3501-Fall2024/wiki/Session-8-(10.28))   
 [Session 9 (11.4)](https://github.com/entertainmenttechnology/Berkoy-MTEC3501-Fall2024/wiki/Session-9-(11.4))    
 [Session 10 (11.11)](https://github.com/entertainmenttechnology/Berkoy-MTEC3501-Fall2024/wiki/Session-10-(11.11))   
-[Session 11 (11.18)](https://github.com/entertainmenttechnology/Berkoy-MTEC3501-Fall2024/wiki/Session-11-(11.18))
+[Session 11 (11.18)](https://github.com/entertainmenttechnology/Berkoy-MTEC3501-Fall2024/wiki/Session-11-(11.18))  
+[Session 12 (11.25)](https://github.com/entertainmenttechnology/Berkoy-MTEC3501-Fall2024/wiki/Session-12-(11.25))
