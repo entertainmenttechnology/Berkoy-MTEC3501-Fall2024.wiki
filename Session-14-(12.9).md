@@ -26,3 +26,8 @@ _Reflect on the following, writing a paragraph for each prompt, around one page 
 * **Reflect on the feedback you received throughout the semester.** Describe how feedback from the panelists, your prof, your peers, and any other faculty who you met with outside of class influenced the development of your project proposal. Which feedback did you find most helpful?
 * **Advice for the next cohort.** Knowing all that you know now, what advice do you have for the next cohort of students coming into this class? 
 * **Submit your reflection to me as a PDF via DM on Discord** and label the file "Session14-[yourName]-Reflect" (e.g. "Session14-AllisonB-Reflect").      
+
+## Recommended: Thursday, 12/12 Culmination Poster / Demo Presentations 
+
+On Thursday, 12/12 from 1-3 PM, the current cohort of ENT + MTEC Culmination students will present posters and demos of their Culmination projects. Please attend! _(To incentivize this further: anyone who attends for at least 30 minutes will receive extra credit.)_
+ 
